@@ -1,0 +1,6 @@
+
+{
+  "name": "PulseAI - Intelligent News Aggregator",
+  "description": "An automated news platform that fetches the latest global headlines and provides deep AI-driven critiques, summaries, and commentary using Gemini search grounding.",
+  "requestFramePermissions": []
+}
